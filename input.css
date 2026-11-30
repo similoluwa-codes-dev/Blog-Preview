@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "Figtree";
+    src: url(assets/fonts/Figtree-VariableFont_wght.ttf) format("truetype");
+     font-weight: 100 1000;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face{
+    font-family: "Figtree";
+    src: url(./assets/fonts/Figtree-Italic-VariableFont_wght.ttf) format("truetype");
+    font-weight: 100 1000;
+    font-style: italic;
+    font-display: swap;
+}
+
+@theme{
+    /* COLORS */
+    --color-brandyellow: hsl(47, 88%, 63%);
+    --color-brandwhite: hsl(0, 0%, 100%);
+    --color-brandgray: hsl(0, 0%, 42%);
+    --color-brandgrayy: hsl(0, 0%, 7%);
+
+    /* FONTS */
+    --font-Figtree: "Figtree", sans-serif;
+
+    /* DROP SHADOW */
+    --drop-shadow-3xl: 0 35px 35px hsl(0, 0%, 7%); 
+}
+
